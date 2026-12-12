@@ -164,7 +164,7 @@ window.SITE = {
       kicker: "Tableau map · survey",
       summary: "Mapping UC Davis's progress on the UN Sustainable Development Goals.",
       tagline: "🌍 Mapping UC Davis's Progress on the UN SDGs",
-      link: "[Tableau Link] (https://public.tableau.com/views/seedgrant1/Sheet3?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)",
+      link: "[Tableau Link](https://public.tableau.com/views/seedgrant1/Sheet3?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)",
       stat: "1,000+ rows cleaned",
       cat: ["data"],
       year: "2026",
