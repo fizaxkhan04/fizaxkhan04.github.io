@@ -300,6 +300,7 @@
       <p class="mono d-kicker">${esc(p.kicker)} · ${p.year}</p>
       <h2 class="d-title" id="dTitle">${esc(p.title)}</h2>
       ${p.tagline ? `<p class="d-tagline">${esc(p.tagline)}</p>` : ""}
+      ${p.link ? `<p class="d-link">${rich(p.link)}</p>` : ""}
       <dl class="d-metarow">${meta}</dl>
       <div class="d-media">${media}</div>
       ${p.links.length ? `<div class="d-links">${p.links.map((l) => `<a href="${l.url}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("")}</div>` : ""}
